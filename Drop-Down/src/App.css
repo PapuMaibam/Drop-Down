@@ -1,0 +1,45 @@
+body {
+  background: #020617;
+  font-family: Arial, sans-serif;
+  color: #e5e7eb;
+}
+
+.dropdown-app {
+  width: 320px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #38bdf8;
+  background: #0a0f23;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.3);
+}
+
+h2 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 16px;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid #38bdf8;
+  margin-bottom: 14px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 8px;
+  margin-bottom: 6px;
+  background: #020617;
+  border: 1px solid #1e40af;
+  border-radius: 6px;
+  text-align: center;
+}
